@@ -1,0 +1,13 @@
+transaction_id,customer_name,email,merchant,category,description,city,state,amount,transaction_date,notes
+TXN-1001,"  aLiCe  jOhNsOn "," ALICE.J@EXAMPLE.COM ","  green valley market "," GROCERY "," weekly   grocery   purchase "," denver ","co"," 54.90 ","2026-11-01","  first   visit "
+TXN-1002,"BOB SMITH","bob.smith@example.com","north star fuel"," GAS ","fuel purchase!!!","austin","tx"," 42.10","2026-11-02",""
+TXN-1003,"  charlie brown","CHARLIE.BROWN@EXAMPLE.COM","  bluebird cafe  ","food","coffee &   breakfast","seattle","wa","18.75 ","2026-11-03","  check receipt "
+TXN-1004,"Diana   Prince","diana.prince@example.com  ","CITY BOOKS"," shopping ","books, stationery","portland","OR"," 31.20","2026-11-03","online order"
+TXN-1005,"  edward jones ","edward.jones@example.com","river pharmacy"," HEALTH ","prescription   pickup","boston","ma","12.99","2026-11-04",""
+TXN-1006,"FIONA GREEN"," FIONA.GREEN@EXAMPLE.COM","sunrise bakery","food","bread   and pastries","miami","FL"," 9.50 ","2026-11-05","  loyalty   member "
+TXN-1007,"george miller","george.miller@example.com","  metro transit ","transport","monthly pass","chicago","il"," 75.00","2026-11-06",""
+TXN-1008,"  hannah lee","HANNAH.LEE@EXAMPLE.COM ","cloud nine cinema","entertainment","movie tickets!!!","san jose","ca","26.00","2026-11-07","  weekend "
+TXN-1009,"Ivan Petrov","ivan.petrov@example.com","oak & pine hardware"," HOME ","paint   supplies","phoenix","az"," 63.45","2026-11-08",""
+TXN-1010,"jULIA rOBERTS","julia.roberts@example.com","silver line books","shopping","novel purchase","dallas","TX","15.99 ","2026-11-09","gift   wrap"
+TXN-1011,"Kevin   Patel","kevin.patel@example.com","green valley market","grocery","fresh produce","denver","CO"," 23.80","2026-11-10",""
+TXN-1012,"  Laura Chen ","LAURA.CHEN@EXAMPLE.COM","bluebird cafe"," FOOD ","lunch   with   team","seattle","wa"," 22.40 ","2026-11-11","team meal"

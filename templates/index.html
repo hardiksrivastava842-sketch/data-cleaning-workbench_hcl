@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Cleaning Workbench</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="topbar">
+  <div><div class="eyebrow">FUNDAMENTALS OF DATA ENGINEERING</div><h1>Data Cleaning Workbench</h1>
+  <p>Clean messy CSV data with ordered rules, preview changes, validate, and export.</p></div>
+  <span class="badge">Python · Flask · JavaScript</span>
+</header>
+
+<main>
+  <section class="panel upload-panel">
+    <div><h2>1. Load a dataset</h2><p>Upload a CSV file or try the included transaction sample.</p></div>
+    <form id="uploadForm">
+      <input type="file" id="csvFile" accept=".csv">
+      <button type="submit" class="primary">Upload CSV</button>
+      <button type="button" id="sampleBtn" class="secondary">Load sample data</button>
+    </form>
+    <div id="status" class="status">No dataset loaded yet.</div>
+  </section>
+
+  <section class="workspace">
+    <section class="panel rules-panel">
+      <div class="section-heading"><div><h2>2. Build cleaning rules</h2><p>Rules run from top to bottom.</p></div>
+        <button id="addRule" class="secondary">＋ Add rule</button></div>
+      <div id="rules"></div>
+      <div class="actions">
+        <button id="applyBtn" class="primary">Apply rules</button>
+        <button id="undoBtn" class="secondary" disabled>Undo</button>
+        <button id="resetBtn" class="ghost">Reset all</button>
+      </div>
+      <div class="tip"><b>Tip:</b> Rule order matters. For example, trim spaces before changing text case.</div>
+    </section>
+
+    <section class="panel report-panel">
+      <div class="section-heading"><div><h2>3. Validation report</h2><p>Quick quality checks on the current data.</p></div>
+        <button id="exportBtn" class="secondary">Export cleaned CSV ↓</button></div>
+      <div id="summary" class="summary"><div><strong>—</strong><span>Rows</span></div><div><strong>—</strong><span>Columns</span></div></div>
+      <div class="table-wrap"><table><thead><tr><th>Column</th><th>Blank cells</th><th>Whitespace</th><th>Repeated values*</th></tr></thead><tbody id="reportBody"><tr><td colspan="4">Load data to see the report.</td></tr></tbody></table></div>
+      <small>*Repeated values are counted within each individual column, not as duplicate rows.</small>
+    </section>
+  </section>
+
+
+  <section class="panel visualization-panel">
+    <div class="section-heading">
+      <div><h2>4. Data visualizations</h2><p>Charts update when you load data or apply cleaning rules.</p></div>
+      <span class="badge">Live charts</span>
+    </div>
+    <div class="charts-grid">
+      <div class="chart-card"><h3>Data quality issues by column</h3><canvas id="qualityChart"></canvas></div>
+      <div class="chart-card"><h3>Transactions by category</h3><canvas id="categoryChart"></canvas></div>
+      <div class="chart-card"><h3>Total spending by category</h3><canvas id="spendingChart"></canvas></div>
+    </div>
+    <p class="chart-note">Charts use the currently loaded dataset. Spending totals include rows whose amount can be parsed as a number.</p>
+  </section>
+
+  <section class="panel preview-panel">
+    <div class="section-heading"><div><h2>5. Before / after data preview</h2><p>Compare the original upload with the current cleaned version.</p></div>
+      <span id="rowCount" class="badge">0 rows</span></div>
+    <div class="compare-grid">
+      <div><h3>Original data</h3><div class="table-wrap"><table id="beforeTable"></table></div></div>
+      <div><h3>Current data</h3><div class="table-wrap"><table id="afterTable"></table></div></div>
+    </div>
+  </section>
+</main>
+<footer>Data Cleaning Workbench · Educational project · CSV files stay in this local Flask app.</footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
